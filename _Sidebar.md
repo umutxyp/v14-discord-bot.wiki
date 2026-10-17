@@ -20,7 +20,6 @@
 
 **Other languages**
 
-- [Türkçe Rehber](Turkce-Rehber)
 
 ---
 

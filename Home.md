@@ -98,7 +98,6 @@ The full guide, with options, buttons, select menus, autocomplete and subcommand
 | [Deployment](Deployment) | Running in production: sharding, VPS, hosting platforms, the health check and logs. |
 | [Troubleshooting](Troubleshooting) | Real error messages, what causes them and how to fix them, plus an FAQ. |
 | [Contributing](Contributing) | How to propose changes, code style, and how to report bugs and security issues. |
-| [Türkçe Rehber](Turkce-Rehber) | A short guide in Turkish. |
 
 ## Useful links
 
